@@ -1,0 +1,55 @@
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing: border-box;
+    font-family: 'Work Sans', sans-serif;
+}
+
+
+h1
+{
+    color:#bde0fe;
+}
+#fotologo
+{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; 
+    object-fit: cover;
+}
+#fotoanimada
+{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.bordes
+{
+    border:2px solid #bde0fe;
+}
+#parrafosINF 
+{
+    color:black;
+    font-weight: bold;
+    font-size: 50px;
+    
+}
+#cajaLogo
+{
+width:100%;
+background-color:#bde0fe;
+padding: 15px 0;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+#textologo
+{
+text-align: center;
+background-color: #BCB19D;
+color: #ffc8dd;
+font-size: 50px;
+ padding: 10px 0;
+}
